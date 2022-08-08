@@ -1,4 +1,3 @@
-# How to Setup
 ## 1. Add required VRChat Parameter
 In order to use VRChat OBS Controller, you need to setup a new parameter as follows
 
