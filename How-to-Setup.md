@@ -1,7 +1,12 @@
 # VRChat
 ## 1. Add required VRChat Parameter
-In order to use VRChat OBS Controller, you need to setup a new parameter as follows
+In order to use VRChat OBS Controller, you need to setup a new parameter that will be used as Sender/Receiver for OBS Controller later
 
+Locate your avatar, and find your avatar parameters (usually you have to scroll down to find it)
+![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/vrchat_01.png)
+
+Add required parameters as follows
+![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/vrchat_02.png)
 ```
 OBSReplayBufferToggle    - bool
 OBSReplayBufferCapture   - bool
@@ -17,7 +22,9 @@ OBSSceneSwitchSelector   - Int
 Get VRC OBS Controller Unity Asset from Gumroad [here](https://nerdywoffy.gumroad.com/l/vrchat-obs-controller), drag and drop them to your Unity Avatar Project (it should be available under `NerdyWoffy/VRCOBS` folder)
 
 ## 3. Add Menu to Avatar's Menu
-On your avatar, scroll down to Expressions, find Menu of your avatar, double click it. and add another control with type "Sub Menu", drag VRCOBSMenu to the newly created Sub-Menu.
+On your avatar, scroll down on Inspector and find Menu of your avatar (refer to first image above), double click it. and add another control with type "Sub Menu" (on top right corner, you might find button called "Add"), choose VRCOBSMenu from Menu selector or just drag VRCOBSMenu to the newly created Sub-Menu.
+
+![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/vrchat_03.png)
 
 # OBS
 In order to use this asset, you need to install OBS Websocket for your OBS Studio. You can get `obs-websocket` installer [here](https://github.com/obsproject/obs-websocket/releases)
