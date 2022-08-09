@@ -32,7 +32,7 @@ In order to use this asset, you need to install OBS Websocket for your OBS Studi
 **Please note that this feature only works on OBS Websocket v4 for now**
 
 # Configuration
-Please refer to Configuration section of this wiki
+Please refer to [Configuration](https://github.com/nerdywoffy/vrchat-obs-controller/wiki/Configuration) section of this wiki
 
 # Testing
 Once it's already installed, Test and Build your avatar to VRChat, and turn on OSC menu from VRChat Radial Menu -> Options -> OSC -> Enable.
