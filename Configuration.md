@@ -1,3 +1,5 @@
+Example Configuration can be found [here](https://github.com/nerdywoffy/vrchat-obs-controller/blob/master/.github/assets/config.example.yaml)
+
 # OSC
 ## Sender
 ### Host
