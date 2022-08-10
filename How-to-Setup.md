@@ -29,7 +29,7 @@ On your avatar, scroll down on Inspector and find Menu of your avatar (refer to 
 # OBS
 In order to use this asset, you need to install OBS Websocket for your OBS Studio. You can get `obs-websocket` installer [here](https://github.com/obsproject/obs-websocket/releases)
 
-**Please note that this feature only works on OBS Websocket v4 for now**
+**Please note that this feature only works on OBS Websocket v4.x.x for now (Development and testing were done on [OBS Websocket v4.9.1 Compat](https://github.com/obsproject/obs-websocket/releases/tag/5.0.1))**
 
 If it's installed correctly, you might able to see "WebSockets Server Settings (4.x Compat) menu under `Tools` menu
 ![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/obs_01.png)
