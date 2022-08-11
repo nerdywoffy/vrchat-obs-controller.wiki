@@ -4,7 +4,7 @@ Streamlabs integration are introduced since v1.1.0, which allows user to control
 ```
 ...
 OBS:
-  WebsocketVersion: "streamlabs"
+  WebsocketVersion: "streamlabs" # change to "streamlabs"
   Credential:
     Host: "127.0.0.1"
     Port: 59650 # Check image below to retrieve port number
