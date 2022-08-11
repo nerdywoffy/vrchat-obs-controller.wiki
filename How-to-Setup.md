@@ -36,12 +36,14 @@ If it's installed correctly, you might able to see "WebSockets Server Settings (
 ![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/obs_01.png)
 
 
+You can change adjust your OBS WebSocket port and password as well there
+![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/obs_02.png)
+
+
 ## Streamlabs
 Refer to ["Streamlabs Integration" wiki](https://github.com/nerdywoffy/vrchat-obs-controller/wiki/Streamlabs-Integration) to setup your Streamlabs in order to work with VRC OBS Controller
 
 
-You can change adjust your OBS WebSocket port and password as well there
-![](https://raw.githubusercontent.com/nerdywoffy/nerdywoffy.github.io/master/assets/vrchat/obs_02.png)
 # Configuration
 Please refer to [Configuration](https://github.com/nerdywoffy/vrchat-obs-controller/wiki/Configuration) section of this wiki
 
