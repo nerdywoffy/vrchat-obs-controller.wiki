@@ -15,7 +15,7 @@ VRChat Receiver Port (Should be set to 9001, unless if you specify custom port n
 
 # OBS
 ## WebsocketVersion
-Websocket Version that can be used, for now only `v4` supported
+Websocket Version that can be used, for now only `v4`, `streamlabs` supported (check on How to Setup wiki for more info)
 ## Credential
 ### Host
 OBS Websocket Host (set to localhost if it's on the same machine)
